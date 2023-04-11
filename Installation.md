@@ -1,4 +1,3 @@
-# Installation
 Installing SpiderSuite involves a series of simple steps which must be completed in the correct
 sequence for the installation to be successful.
 

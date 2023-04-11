@@ -1,5 +1,3 @@
-# Spider Suite User Interface
-
 ## Main Window
 SpiderSuite’s Main window contains the following information.
 
