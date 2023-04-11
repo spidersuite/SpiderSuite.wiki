@@ -1,12 +1,15 @@
 - Start
+  - [Home](Home)
   - [Overview](Overview)
   - [Installation](Installation)
   - [Features](Features)
+
 - Components
   - [User Interface](UserInterface)
       - [Main Window](UserInterface#main-window)
+
 - Spider
-  - [Configuration](Configurations)
+  - [Configurations](Configurations)
       - [Limits](Configurations#limits-configuration)
       - [Crawler](Configurations#crawler-configuration)
       - [Headers](Configurations#headers-configuration)
@@ -18,7 +21,23 @@
       - [Export](Configurations#configure-exports)
       - [Passive Crawler](Configurations#passive-crawler-configuration)
       - [Misc](Configurations#misc-configuration)
+
   - [Crawling](Crawling)
+
   - [Analysis](Analysis)
-- [Articles](Articles)
+      - [Structure](Analysis#page-structure)
+      - [Source](Analysis#page-source)
+      - [Graph](Analysis#crawl-graph-visualization)
+
+- Tools
+  - [Passive Crawler Tool](Tools#passive-crawler-tool)
+  - [Request Tool](Tools#request-tool)
+  - [SSL Certificates Tool](Tools#ssl-certificates-tool)
+  - [Decoder Tool](Tools#decoder-tool)
+  - [Compare Tool](Tools#compare-tool)
+  - [Search Tool](Tools#search-tool)
+
+- Resources
+  - [Articles](Articles)
+
 - [Sponsors](Sponsors)

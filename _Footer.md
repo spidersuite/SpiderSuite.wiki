@@ -1,1 +1,1 @@
-[Return to readme](https://github.com/3nock/SpiderSuite)
+[SpiderSuite](https://github.com/3nock/SpiderSuite) | [Documentation](https://github.com/3nock/SpiderSuite/wiki) | [Sponsor](https://github.com/3nock/SpiderSuite/SPONSORS.md) | [Blog](https://3nock.github.io/SpiderSuite) | [Twitter](https://twitter.com/Spider_Suite) | [Telegram](https://t.me/SpiderSuite)

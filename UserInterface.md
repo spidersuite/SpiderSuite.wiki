@@ -1,9 +1,12 @@
-## Main Window
+## **Main Window**
 SpiderSuite’s Main window contains the following information.
 
-## Menu Bar Items
+<img src="res/mainwindow.png"/>
 
-### Application
+## **Menu Bar Items**
+
+* **Application**
+
 **•	Open** - opens a project from the file system.
 
 **•	Open Recent** - shows and opens recent SpiderSuite projects you’ve been working on.
@@ -19,7 +22,7 @@ links from Zed Attack Proxy(ZAP)(,xml files), data from Fiddler(.saz files), lin
 
 **•	Exit** - Closes the application.
 
-### Tools
+* **Tools**
 
 **•	Search Tool** – Searches the current project’s data in the database and returns all the pages that contains that particular search query. The search can take a long or short period depending on the size of the project.
 
@@ -27,11 +30,11 @@ links from Zed Attack Proxy(ZAP)(,xml files), data from Fiddler(.saz files), lin
 
 **•	Compare Tool** - compares two different pages or crawls then highlights the differences and similarities of the two pages or crawls. 
 
-### Options
+* **Options**
 
 **•	Preferences** - All program’s settings and scan configurations.
 
-### Help
+* **Help**
 
 **•	Log Viewer** – Displays all scan and program logs.
 
