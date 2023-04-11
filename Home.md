@@ -1,4 +1,3 @@
-# Welcome to the Spider Suite wiki!
 This documentation is the main source of documentation for users working with [Spider Suite](https://github.com/3nock/SpiderSuite).
 
 ## Getting Started

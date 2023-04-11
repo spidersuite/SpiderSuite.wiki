@@ -1,5 +1,3 @@
-# Sponsors
-
 The following organizations and individuals are/have financially supported Spider Suite's development.
 
 * Enock [http://twitter.com/3nock_](http://twitter.com/3nock_)
