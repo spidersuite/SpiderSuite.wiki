@@ -22,8 +22,8 @@ This documentation is the main source of documentation for users working with [S
   * [Search Tool](Tools#search-tool): Tool for searching the entire crawled project.
 
 ## Guidelines
-- [Reporting bugs](Guidelines#reporting-bugs) Reporting Spider Suite's software bugs
-- [Feature Request](Guidelines#feature-request): Requesting for new features for Spider Suite
+- [Reporting bugs](BugReport.yml): Reporting Spider Suite's software bugs
+- [Feature Request](FeatureRequest): Requesting for new features for Spider Suite
 
 ## Resources
 - [Articles](Articles): All articles and blog posts on Spider Suite.

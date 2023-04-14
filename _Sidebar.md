@@ -23,6 +23,11 @@
       - [Misc](Configurations#misc-configuration)
 
   - [Crawling](Crawling)
+      - [Supported Features](Crawling#features-supported-by-spider-suite-crawler)
+      - [Crawling From Single Link](Crawling#crawling-from-a-single-link)
+      - [Crawling From seed Links](Crawling#crawling-a-target-with-seed)
+      - [Crawling Constant number of links](Crawling#crawling-a-constant-number-of-links)
+      - [Troubleshooting Crlawer](Crawling#troubleshooting-the-crawler)
 
   - [Analysis](Analysis)
       - [Structure](Analysis#page-structure)
