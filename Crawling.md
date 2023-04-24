@@ -103,6 +103,7 @@ After stopping the crawler you may be prompted to save all the remaining target 
 If you accept all the pending links will be added to the passive crawler tab.
 
 <img src="res/passive_sitemap.png">
+
 If you deny all the pending links will be discarded.
 
 ## **Crawling a Target with Seed**

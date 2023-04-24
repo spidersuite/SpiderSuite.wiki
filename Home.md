@@ -3,10 +3,7 @@ This documentation is the main source of documentation for users working with [S
 ## Getting Started
 * [Overview](Overview): Introduction to Spider Suite.
 * [Installation](Installation): How To install Spider Suite on your machine.
-* [Features](Features): Spider Suite's main features and tools.
-
-## Components
-  - [User Interface](UserInterface): Spider Suite's intuitive user interface.
+* [User Interface](UserInterface): Spider Suite's intuitive user interface.
 
 ## Spider
 * [Configuration](Configurations): How to configure the Spider Suite's crawler.
@@ -29,4 +26,4 @@ This documentation is the main source of documentation for users working with [S
 - [Articles](Articles): All articles and blog posts on Spider Suite.
 
 ## Sponsors
-- [Sponsors](Sponsors): Individuals and Companies financially supporting Spider Suite's development.
+- [Sponsors](Sponsors): Individuals and Organizations financially supporting Spider Suite's development.

@@ -2,13 +2,9 @@
   - [Home](Home)
   - [Overview](Overview)
   - [Installation](Installation)
-  - [Features](Features)
-
-- Components
   - [User Interface](UserInterface)
-      - [Main Window](UserInterface#main-window)
 
-- Spider
+- Spider / Crawler
   - [Configurations](Configurations)
       - [Limits](Configurations#limits-configuration)
       - [Crawler](Configurations#crawler-configuration)
@@ -25,9 +21,9 @@
   - [Crawling](Crawling)
       - [Supported Features](Crawling#features-supported-by-spider-suite-crawler)
       - [Crawling From Single Link](Crawling#crawling-from-a-single-link)
-      - [Crawling From seed Links](Crawling#crawling-a-target-with-seed)
+      - [Crawling From Seed Links](Crawling#crawling-a-target-with-seed)
       - [Crawling Constant number of links](Crawling#crawling-a-constant-number-of-links)
-      - [Troubleshooting Crlawer](Crawling#troubleshooting-the-crawler)
+      - [Troubleshooting Crawler](Crawling#troubleshooting-the-crawler)
 
   - [Analysis](Analysis)
       - [Structure](Analysis#page-structure)
@@ -44,5 +40,3 @@
 
 - Resources
   - [Articles](Articles)
-
-- [Sponsors](Sponsors)
