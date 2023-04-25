@@ -19,16 +19,11 @@
       - [Misc](Configurations#misc-configuration)
 
   - [Crawling](Crawling)
-      - [Supported Features](Crawling#features-supported-by-spider-suite-crawler)
+      - [Crawler Configuration](Crawling#configure-the-crawler)
       - [Crawling From Single Link](Crawling#crawling-from-a-single-link)
-      - [Crawling From Seed Links](Crawling#crawling-a-target-with-seed)
-      - [Crawling Constant number of links](Crawling#crawling-a-constant-number-of-links)
-      - [Troubleshooting Crawler](Crawling#troubleshooting-the-crawler)
-
-  - [Analysis](Analysis)
-      - [Structure](Analysis#page-structure)
-      - [Source](Analysis#page-source)
-      - [Graph](Analysis#crawl-graph-visualization)
+      - [Advance Crawling](Crawling#advance-crawling)
+      - [Sitemap](Crawling#sitemap)
+      - [Graph](Crawling#graph)
 
 - Tools
   - [Passive Crawler Tool](Tools#passive-crawler-tool)

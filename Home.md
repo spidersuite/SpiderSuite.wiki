@@ -8,7 +8,6 @@ This documentation is the main source of documentation for users working with [S
 ## Spider
 * [Configuration](Configurations): How to configure the Spider Suite's crawler.
 * [Crawling](Crawling): Crawling targets with Spider Suite.
-* [Analysis](Analysis): Mapping and Visualizing target's entire crawled surface. 
 
 ## Tools
   * [Passive Crawler Tool](Tools#passive-crawler-tool): Tool for obtaining target url links passively.
@@ -18,12 +17,5 @@ This documentation is the main source of documentation for users working with [S
   * [Compare Tool](Tools#compare-tool): Tool for comparing crawled pages and entire crawl projects.
   * [Search Tool](Tools#search-tool): Tool for searching the entire crawled project.
 
-## Guidelines
-- [Reporting bugs](BugReport.yml): Reporting Spider Suite's software bugs
-- [Feature Request](FeatureRequest): Requesting for new features for Spider Suite
-
 ## Resources
 - [Articles](Articles): All articles and blog posts on Spider Suite.
-
-## Sponsors
-- [Sponsors](Sponsors): Individuals and Organizations financially supporting Spider Suite's development.
