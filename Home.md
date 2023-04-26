@@ -11,7 +11,6 @@ This documentation is the main source of documentation for users working with [S
 
 ## Tools
   * [Passive Crawler Tool](Tools#passive-crawler-tool): Tool for obtaining target url links passively.
-  * [Request Tool](Tools#request-tool): Tool for sending request and visualizing responses.
   * [SSL Certificates Tool](Tools#ssl-certificates-tool): Tool for obtaining and visualizing SSL Certificates.
   * [Decoder Tool](Tools#decoder-tool): Tool for encoding and decoding Text.
   * [Compare Tool](Tools#compare-tool): Tool for comparing crawled pages and entire crawl projects.

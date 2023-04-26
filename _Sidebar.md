@@ -27,7 +27,6 @@
 
 - Tools
   - [Passive Crawler Tool](Tools#passive-crawler-tool)
-  - [Request Tool](Tools#request-tool)
   - [SSL Certificates Tool](Tools#ssl-certificates-tool)
   - [Decoder Tool](Tools#decoder-tool)
   - [Compare Tool](Tools#compare-tool)
