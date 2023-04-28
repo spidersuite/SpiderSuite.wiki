@@ -1,4 +1,4 @@
-- Start
+- Getting Started
   - [Home](Home)
   - [Overview](Overview)
   - [Installation](Installation)
