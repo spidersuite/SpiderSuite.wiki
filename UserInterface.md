@@ -1,4 +1,4 @@
-## **Main Window**
+# **Main Window**
 SpiderSuite’s Main window contains the following information.
 
 <img src="res/mainwindow.png"/>
@@ -10,7 +10,7 @@ SpiderSuite’s Main window contains the following information.
 - [Source View](#source-view)
 - [Graph View](#graph-view)
 
-# **Menu & Tool Bar**
+## **Menu & Tool Bar**
 
 Contains actions that can be performed on the application and the project.
 
@@ -73,7 +73,7 @@ Contains actions that can be performed on the application and the project.
 
     - **About Qt** - Information about Qt C++ Framework used to create SpiderSuite.
 
-# Sitemap View
+## **Sitemap View**
 
 Displays the crawled pages or pages imported from other tools.
 
@@ -100,7 +100,7 @@ Displays the crawled pages or pages imported from other tools.
 
 - **[Action >] button** - Provides a menu of actions that you can perform on the displayed sitemap pages.
 
-# Request View
+## **Request View**
 
 Perfoms HTTP(S) request on the provided target then saves and display the results.
 
@@ -116,7 +116,7 @@ This feature is useful for performing manual tests on a target. The request are 
 
 - **History List** - Displays the pages that you have requested, you can access the pages content by simply clicking on them.
 
-# Structure View
+## **Structure View**
 
 Displays the contents extracted from the crawled pages. Click on a page in Sitemap or Request History to access the page's contents in structure view.
 
@@ -138,7 +138,7 @@ Displays the contents extracted from the crawled pages. Click on a page in Sitem
 
 - **Wappalyzer Tab** - Detects and Displays all the web technologies used on that page.
 
-# Source View
+## **Source View**
 
 Displays the source (response body) of the crawled page. Click on a page in Sitemap or Request History to access the page's source in Source view.
 
@@ -147,7 +147,7 @@ Displays the source (response body) of the crawled page. Click on a page in Site
 - **Tree view** - Displays the page's source in a tree format (available for html, xml, json and css files only for now).
 - **Image View** - Displays the image (available for image files only)
 
-# Graph View
+## **Graph View**
 
 Visualizes the crawled pages on a graph. Visualizes either the entire sitemap of a branch of the pages from the sitemap tree view.
 

@@ -113,13 +113,13 @@ Configures the spider to accept and use cookies sent by the target server. The s
 
 An HTTP cookie (web cookie, browser cookie) is a small piece of data that a server sends to a user's web browser (in this case SpiderSuite). Cookies are mainly used for three purposes: Session management, Personalization & Tracking.
 
-* **Ignore all Parameters in html links:**
+* **Ignore query parameters in html links:**
 
 Configures the crawler to ignore all query parameters in all html links it crawls. e.g.
 https://example.com?param1=1&param2=2 => https://example.com
 
 
-* **Ignore all Parameters in Resource links:**
+* **Ignore query parameters in Resource links:**
 
 Configures the crawler to ignore all query parameters in resource links only. Resource links here refers to links which are not of html filetype e.g. js, css, xml, json links.
 
@@ -142,7 +142,7 @@ Configures the crawler to crawl only the links that it extracts from the crawled
 E.g. For a linked link https://example.com/dir1/dir2/dir3, the crawler will only fetch for page https://example.com/dir1/dir2/dir3 and won’t try to crawl other directory pages found in this link such as https://example.com/dir1 and https://example.com/dir/dir2.
 
 
-* **Crawl External Resources:**
+* **Crawl Resource Links from external domains:**
 
 Configures the spider to crawl resources (images, css, js, json, xml & fonts) hosted from a different host. Most webpages uses resources hosted from different hosts. If this feature is selected external resources will are crawled if this feature not selected only resources from the target host will be crawled.
 
@@ -156,6 +156,35 @@ This helps preventing duplicate pages as most of the time the link with and with
 
 `Use with Caution: because the two pages might be different`
 
+* **Extract links from script tag**
+
+Configures the crawler to extract links from javascript code inside the `script` tag. 
+
+If the pages contains many, long and repeatitive javascript scripts it slow might slow down the extraction process hence this configuration disables extraction of links from these scripts.
+
+The disadvantage to this is that the scripts may contain useful links that could expand the target scope.
+
+* **Extract links from style tag**
+
+Configures the crawler to extract links from CSS code inside the `style` tag. 
+
+If the pages contains many, long and repeatitive CSS code it slow might slow down the extraction process hence this configuration disables extraction of links from these styles.
+
+The disadvantage to this is that the styles may contain useful links that could expand the target scope.
+
+* **Extract links from comments**
+
+Configures the crawler to extract links from code comments.
+
+If the pages contains many, long and repeatitive code comments it might slow slow down the extraction process hence this configuration disables extraction of links from these comments.
+
+The disadvantage to this is that the comments may contain useful links that could expand the target scope.
+
+* **Add failed requests (4XX and 5XX) to sitemap**
+
+Configures the crawler not to discard 4XX and 5XX error responses and instead, add them to database and send them to sitemap.
+
+Connection, SSL and other system errors will not be added to sitemap only error responses with 4XX and 5XX.
 
 * **File types to Crawl:**
 

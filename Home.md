@@ -1,4 +1,4 @@
-This documentation is the main source of documentation for users working with [Spider Suite](https://github.com/3nock/SpiderSuite).
+This documentation is the main source of documentation for users working with [Spider Suite](https://SpiderSuite.github.io).
 
 ## Getting Started
 * [Overview](Overview): Introduction to Spider Suite.
