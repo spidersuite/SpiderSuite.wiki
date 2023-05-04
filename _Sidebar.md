@@ -25,7 +25,7 @@
       - [Sitemap](Crawling#sitemap)
       - [Graph](Crawling#graph)
 
-- Tools
+- [Tools](Tools)
   - [Passive Crawler Tool](Tools#passive-crawler-tool)
   - [SSL Certificates Tool](Tools#ssl-certificates-tool)
   - [Decoder Tool](Tools#decoder-tool)
