@@ -6,6 +6,7 @@
 
 - Spider / Crawler
   - [Configurations](Configurations)
+      - [General](Configurations#general-configuration)
       - [Limits](Configurations#limits-configuration)
       - [Crawler](Configurations#crawler-configuration)
       - [Headers](Configurations#headers-configuration)
@@ -16,7 +17,6 @@
       - [Graph](Configurations#graph-configuration)
       - [Export](Configurations#configure-exports)
       - [Passive Crawler](Configurations#passive-crawler-configuration)
-      - [Misc](Configurations#misc-configuration)
 
   - [Crawling](Crawling)
       - [Crawler Configuration](Crawling#configure-the-crawler)
