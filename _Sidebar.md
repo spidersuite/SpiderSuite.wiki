@@ -5,7 +5,7 @@
   - [User Interface](ui)
 
 - Configurations
-  - [Application](configurations/application)
+  - [Application](/configurations/application)
   - [Crawler](configurations/crawler)
   - [Fuzzer](configurations/fuzzer)
   - [Intercept](configurations/intercept)
