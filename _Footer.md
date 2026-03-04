@@ -1,1 +1,1 @@
-[Website](https://SpiderSuite.github.io) | [Twitter](https://twitter.com/spider_suite) | [Telegram](https://t.me/SpiderSuite) | [Contacts](https://github.com/3nock/SpiderSuite/blob/main/CONTACTS.md)
+[Website](https://SpiderSuite.io) | [Twitter](https://twitter.com/spider_suite) | [Discord](https://discord.gg/7Gw4n7M2PG) | [Contacts](https://github.com/spidersuite/SpiderSuite/blob/main/CONTACTS.md)

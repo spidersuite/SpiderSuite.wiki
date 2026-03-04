@@ -1,20 +1,15 @@
+Welcome to the SpiderSuite documentation. Everything you need to know to get started and master security testing with spidersuite.
 This documentation is the main source of documentation for users working with [Spider Suite](https://SpiderSuite.github.io).
 
-## Getting Started
-* [Overview](Overview): Introduction to Spider Suite.
-* [Installation](Installation): How To install Spider Suite on your machine.
-* [User Interface](UserInterface): Spider Suite's intuitive user interface.
+## What is SpiderSuite?
 
-## Spider
-* [Configuration](Configurations): How to configure the Spider Suite's crawler.
-* [Crawling](Crawling): Crawling targets with Spider Suite.
+SpiderSuite is a comprehensive web crawling and security testing platform designed for security professionals, penetration testers, and security researchers. It provides a powerful suite of tools for discovering, analyzing, and testing web applications for vulnerabilities.
 
-## Tools
-  * [Passive Crawler Tool](Tools#passive-crawler-tool): Tool for obtaining target url links passively.
-  * [SSL Certificates Tool](Tools#ssl-certificates-tool): Tool for obtaining and visualizing SSL Certificates.
-  * [Decoder Tool](Tools#decoder-tool): Tool for encoding and decoding Text.
-  * [Compare Tool](Tools#compare-tool): Tool for comparing crawled pages and entire crawl projects.
-  * [Search Tool](Tools#search-tool): Tool for searching the entire crawled project.
+## Getting Help
+
+- **Discord Community** - Join our [Discord server](https://discord.gg/7Gw4n7M2PG)
+- **GitHub Issues** - Report bugs on [GitHub](https://github.com/spidersuite/SpiderSuite)
+- **Email Support** - Contact us at contact@spidersuite.com
 
 ## Resources
 - [Articles](Articles): All articles and blog posts on Spider Suite.

@@ -1,57 +1,179 @@
-## **Passive Crawler Tool**
-Uses OSINT (open source intelligence) sources: [waybackmachine](https://wayback.archive-it.org) and [Arquivo](https://arquivo.pt/) to obtain all publicly available url links of the target. You can use the obtained links as seed links for the next crawl.
-
-<center><img src="res/passive_crawler_tool.png"></center>
-
-## **SSL Certificates Tool**
-Fetches SSL certificates of a particular target hostname. It does this by trying to establish a secure connection to the hostname and when done it returns the target hostname ssl certificate and closes the connection.
-
-<center><img src="res/ssl_tool.png"></center>
+SpiderSuite includes specialized tools for encoding, decoding, and comparing web data.
 
 ## **Decoder Tool**
-`Encodes`, `Decodes` or `Hashes` the input data using the choosen encoding, decoding or hashing algorithm. 
-- Encoding algorithms
-    - URL
-    - HTML
-    - Base64
-    - Hex
-    - Gzip
-    - Brotli
-- Hashing algorithms
-    - Md4
-    - Md5
-    - Sha1
-    - Sha224
-    - Sha256
-    - Sha384
-    - Sha512
-    - Sha3_224
-    - Sha3_256
-    - Sha3_384
-    - Sha3_512
-    - Keccak_224
-    - Keccak_256
-    - Keccak_384
-    - Keccak_512
+![Decoder tool](res/decoder_tool.png)
 
-<center><img src="res/decoder_tool.png"></center>
+The Decoder Tool provides encoding, decoding, encryption, decryption, compression, decompression, and hashing capabilities.
 
-Many other encoding,decoding and hashing algorithms will be added in the coming versions.
+### Overview
+The tool uses a `Recipe` system similar to CyberChef, where you chain multiple operations together. Each operation processes the output of the previous operation.
 
+### Interface
+The Decoder Tool has three main sections:
 
-## **Search Tool**
-Searches the current project’s data in the database and returns all the pages that contains that particular search query. The search can take a long or short period depending on the size of the project.
+1. **Operations Table** - Available operations to choose from
+2. **Recipe Table** - Your chain of operations
+3. **Input/Output Panels** - Data transformation preview
 
-<center><img src="res/search_tool.png"></center>
+### How to Use
+
+- [Step1] **Enter Input Data**
+
+Paste or type your data in the **Input** panel. The data can be:
+
+- Text strings
+- Base64 encoded data
+- Hex strings
+- URL encoded strings
+- JSON data
+- Any other text-based data
+
+- [Step2] **Add Operations**
+
+Drag and drop operations from the **Operations Table** to the **Recipe Table**.
+
+You can add as many operations as needed - they execute in sequence from top to bottom.
+
+- [Step3] **View Results**
+
+The **Output** panel shows the result after applying all recipe operations. The output updates automatically as you modify the recipe or input.
+
+- [Step1] **Copy or Export**
+
+Copy the output to clipboard or export it to a file for further use.
+
+### Available Operations
+
+#### Encoding Operations
+
+- **Base64 Encode** - Encode data to Base64
+- **URL Encode** - Percent-encode special characters
+- **Hex Encode** - Convert to hexadecimal
+- **HTML Entity Encode** - Encode HTML special characters
+- **Unicode Encode** - Convert to Unicode escape sequences
+
+#### Decoding Operations
+
+- **Base64 Decode** - Decode Base64 strings
+- **URL Decode** - Decode percent-encoded URLs
+- **Hex Decode** - Convert hex to text
+- **HTML Entity Decode** - Decode HTML entities
+- **Unicode Decode** - Decode Unicode escapes
+
+#### Encryption Operations
+
+- **AES Encrypt** - Encrypt with AES algorithm
+- **DES Encrypt** - Encrypt with DES algorithm
+- **RSA Encrypt** - Public key encryption
+- **ROT13** - Simple character substitution
+
+#### Decryption Operations
+
+- **AES Decrypt** - Decrypt AES encrypted data
+- **DES Decrypt** - Decrypt DES encrypted data
+- **RSA Decrypt** - Private key decryption
+- **ROT13** - Reverse ROT13 encoding
+
+#### Hashing Operations
+
+- **MD5** - Generate MD5 hash
+- **SHA1** - Generate SHA-1 hash
+- **SHA256** - Generate SHA-256 hash
+- **SHA512** - Generate SHA-512 hash
+- **HMAC** - Hash-based message authentication
+
+#### Compression Operations
+
+- **Gzip Compress** - Compress with gzip
+- **Deflate Compress** - Compress with deflate
+- **Brotli Compress** - Compress with Brotli
+- **Gzip Decompress** - Decompress gzip data
+- **Deflate Decompress** - Decompress deflate data
+- **Brotli Decompress** - Decompress Brotli data
 
 ## **Compare Tool**
-Compares two different pages or crawls then highlights the differences and similarities of the two pages or crawls.
+![Compare tool](res/compare_tool.png)
 
-- Compare Pages
-Compares two pages for any differences and similarities.
-<center><img src="res/compare_pages_tool.png"></center>
+Compare two pages to identify differences and similarities. Analyze differences between two individual pages.
 
-- Compare Crawls
-Compares two project crawls for any differences among similar pages.
+### Selecting Pages for Comparison
 
-<center><img src="res/compare_crawls_tool.png"></center>
+- [Step1] **Send First Page**
+
+Right-click on a page in **Sitemap**, **History**, or **Graph** view.
+
+Select `To Compare` from the context menu.
+
+- [Step2] **Send Second Page**
+
+Right-click on another page you want to compare.
+
+Select `To Compare` again.
+
+- [Step3] **Both pages are now loaded in the Compare Tool.
+
+#### Configuring Comparison
+
+Before running the comparison, configure these settings:
+
+**Comparison Target:**
+- Request comparison
+- Response comparison
+
+**Comparison Algorithm:**
+- Character-by-character (exact matching)
+- Word-by-word (ignores whitespace differences)
+- Line-by-line (good for formatted content)
+
+**View Mode:**
+- Side-by-side view
+- Unified view
+
+#### Running Comparison
+
+- [Step1] **Select the pages to compare from the dropdowns.**
+</Step>
+
+- [Step2] **Choose comparison algorithm and view preference.**
+
+- [Step3] **Click `[Compare]` button to start comparison.**
+
+- [Step4] **Wait for processing to complete. Results appear in a new dialog.**
+
+### Understanding Results
+
+The comparison results highlight:
+
+- **Green highlighting** - Content added in second page
+- **Red highlighting** - Content removed from first page  
+- **Yellow highlighting** - Content modified between pages
+- **No highlighting** - Content identical in both pages
+
+### Use Cases
+
+#### Testing Changes
+
+Compare the same page before and after making changes:
+
+1. Crawl the site
+2. Make changes to the website
+3. Re-crawl
+4. Compare old vs. new versions
+
+#### A/B Testing
+
+Compare different versions of a page:
+
+- Different user agents
+- Logged in vs. logged out
+- Different user roles
+- Geographic variations
+
+#### Finding Differences
+
+Identify what changed between:
+
+- Development and production environments
+- Different API versions
+- Different language versions
+- Mobile vs. desktop responses

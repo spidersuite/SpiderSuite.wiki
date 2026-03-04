@@ -1,36 +1,32 @@
 - Getting Started
   - [Home](Home)
-  - [Overview](Overview)
-  - [Installation](Installation)
-  - [User Interface](UserInterface)
+  - [Overview](overview)
+  - [Installation](installation)
+  - [User Interface](ui)
 
-- Spider / Crawler
-  - [Configurations](Configurations)
-      - [General](Configurations#general-configuration)
-      - [Limits](Configurations#limits-configuration)
-      - [Crawler](Configurations#crawler-configuration)
-      - [Headers](Configurations#headers-configuration)
-      - [Input Fields](Configurations#input-fields-configuration)
-      - [Exclusion](Configurations#exclusion-configuration)
-      - [Authentication](configurations#authentication-configuration)
-      - [Proxy](Configurations#proxy-configuration)
-      - [Graph](Configurations#graph-configuration)
-      - [Export](Configurations#configure-exports)
-      - [Passive Crawler](Configurations#passive-crawler-configuration)
+- Configurations
+  - [Application](configurations/application)
+  - [Crawler](configurations/crawler)
+  - [Fuzzer](configurations/fuzzer)
+  - [Intercept](configurations/intercept)
+  - [Request](configurations/request)
 
-  - [Crawling](Crawling)
-      - [Crawler Configuration](Crawling#configure-the-crawler)
-      - [Crawling From Single Link](Crawling#crawling-from-a-single-link)
-      - [Advance Crawling](Crawling#advance-crawling)
-      - [Sitemap](Crawling#sitemap)
-      - [Graph](Crawling#graph)
+- Crawling
+  - [Standard Crawler](crawling/standard)
+  - [Headless Crawler](crawling/headless)
+  - [Bruteforce Crawler](crawling/bruteforce)
+  - [Onion(TOR) Crawler](crawling/onion)
+  - [Links Crawler](crawling/links)
 
-- [Tools](Tools)
-  - [Passive Crawler Tool](Tools#passive-crawler-tool)
-  - [SSL Certificates Tool](Tools#ssl-certificates-tool)
-  - [Decoder Tool](Tools#decoder-tool)
-  - [Compare Tool](Tools#compare-tool)
-  - [Search Tool](Tools#search-tool)
+- Serialization
+  - [Exporting](exporting)
+  - [Importing](importing)
+
+- Tools
+  - [Decoder Tool](tools#decoder-tool)
+  - [Compare Tool](tools#compare-tool)
+
+- [HTTPQL](httpql)
 
 - Resources
   - [Articles](Articles)

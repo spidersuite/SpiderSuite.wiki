@@ -1,87 +1,74 @@
-Installing SpiderSuite involves a series of simple steps which must be completed in the correct
-sequence for the installation to be successful.
+Installing Spider Suite involves a series of simple steps which must be completed in the correct sequence for the installation to be successful.
 
-_**NOTE:** `vX.X.X` refers to the version number e.g. `v1.0.0`_
+> [!NOTE]
+> vX.X.X refers to the version number e.g. v1.0.1
 
-## **To Download**
-The installers and portable executable files are available on the SpiderSuite’s Github repository [release page](https://github.com/3nock/SpiderSuite/releases) or official website [download page](https://spidersuite.github.io/download/).
+## To Download
 
-SpiderSuite currently supports Windows and Linux operating systems with x64 architecture. 
+The installers and portable executable files are available on the Spider Suite's  [Github repository](https://github.com/SpiderSuite/SpiderSuite/releases) page or [official website](https://spidersuite.io/download/) download page.
 
-On the release page there are two types of download packages for each of the two systems i.e. `installers` and `portable executable`.
+Spider Suite currently supports Windows and Linux operating systems with x64 architecture.
 
-- Installers
+On the release page there are two types of download packages for each of the two systems i.e. installers and portable executables.
 
-Installers will install SpiderSuite and its dependencies in default choosen location on your machine. 
+### Installers
 
-The installers are `SpiderSuite_vX.X.X_win64_installer.exe` for windows and `SpiderSuite_vX.X.X_linux_installer.run` for linux.
+Installers will install Spider Suite and its dependencies in default chosen location on your machine.
 
-- Portable executables
+The installers are `SpiderSuite_vX.X.X_win64_installer.exe` for windows and `SpiderSuite_vX.X.X_linux_installer.run` for Linux.
 
-Portable executables do not need any installation; you simply download and use directly. 
+### Portable executables
 
-The portable executables are `SpiderSuite_vX.X.X_win64.zip` for Windows and `SpiderSuite_vX.X.X_linux.AppImage` and `SpiderSuite_vX.X.X_linux.tar.gz` for Linux
+Portable executables do not need any installation; you simply download and use directly.
 
-## **To Install**
-Please Note: SpiderSuite is a Graphical User Interface application so all of the steps in this guide refer to the SpiderSuite GUI.
+The portable executables are `SpiderSuite_vX.X.X_win64.zip` for Windows and `SpiderSuite_vX.X.X_linux.AppImage` and `SpiderSuite_vX.X.X_linux.tar.gz` for Linux.
 
-* **For Windows Portable Executables:**
+## To Install
 
-Download and extract `SpiderSuite_vX.X.X_win64.zip` archive and place it at your choosen location, extract the archive then run SpiderSuite.exe simply by double clicking on the program.
+> [!NOTE]
+> Spider Suite is a Graphical User Interface application so all of the steps in this guide refer to the Spider Suite GUI.
 
-* **For Linux Portable Executable:**
+### For Windows Portable Executables
 
-Download `SpiderSuite_vX.X.X_linux.AppImage` and place it at your chosen location, then run it simply by `double clicking` 
+Download and extract `SpiderSuite_vX.X.X_win64.zip` archive and place it at your chosen location, extract the archive then run `SpiderSuite.exe` simply by double clicking on the program.
 
-or 
+### For Linux Portable Executable
 
-using command line with the command:
-
+Download `SpiderSuite_vX.X.X_linux.AppImage` and place it at your chosen location, then run it simply by double clicking or using command line with the command:
 ```bash
 ./SpiderSuite_vX.X.X_linux.AppImage
 ```
 
-OR
+Download `SpiderSuite_vX.X.X_linux.tar.gz` archive and place it at your chosen location.
 
-Download `SpiderSuite_vX.X.X_linux.tar.gz` archive and place it at your choosen location.
- 
-Extract the archive on desired location (you can use GUI option or command line: 
-
+Extract the archive on desired location (you can use GUI option or command line:
 ```bash
 tar –xzf SpiderSuite_vX.X.X_linux.tar.gz
 ```
-Then run it simply by double clicking on the `SpiderSuite/SpiderSuite` 
 
-or 
-
-using command line with the command 
-
+Then run it simply by double clicking on the `SpiderSuite/SpiderSuite` or using command line with the command:
 ```bash
 ./SpiderSuite/SpiderSuite
 ```
 
-* **For Windows Installer:**
+### For Windows Installer
 
-Download `SpiderSuite_vX.X.X_win64_installer.exe` then run the installer, then fill in the required information such as installation location and shortcut names procedually until you finish the installation procedure.
+Download `SpiderSuite_vX.X.X_win64_installer.exe` then run the installer, then fill in the required information such as installation location and shortcut names procedurally until you finish the installation procedure.
 
-* **For Linux Installer:**
+### For Linux Installer
 
-Download `SpiderSuite_vX.X.X_linux_installer.run` then run the installer using the command line :
-
+Download `SpiderSuite_vX.X.X_linux_installer.run` then run the installer by double clicking it or using the command line.
 ```bash
 ./SpiderSuite_vX.X.X_linux_installer.run
 ```
-Then fill in the required information such as installation location and shortcut names precedually until you finish the installation procedure.
 
-_**NOTE:**_
+Then fill in the required information such as installation location and shortcut names procedurally until you finish the installation procedure.
 
-In most windows environment SpiderSuite will run on the first try but case of SipderSuite fails to run on the first try on windows, this could be an indication that your machine does not contain the required MSVC-redistributable package. 
+> [!NOTE]
+> In most windows environment Spider Suite will run on the first try but case of Sipder Suite fails to run on the first try on windows, this could be an indication that your machine does not contain the required MSVC-redistributable package. Worry not Spider Suite comes packaged with the required MSVC-redistributable package in case of this. Simply Install the MSVC-redistributable package which comes with Spider Suite (`SpiderSuite/vcredist_x64.exe`). Also In case Spider Suite fails to connect to the internet and shows SSL errors, install the OpenSSL package which comes packaged with Spider Suite (`SpiderSuite/Win64 OpenSSL v1.1.1n Light.msi`).
 
-Don’t worry, SpiderSuite comes packaged with the required MSVC-redistributable package in case of this. 
+## To Uninstall
 
-Simply Install the MSVC-redistributable package which comes with SpiderSuite (SpiderSuite/vcredist_x64.exe)
+For portable Spider Suite, just delete the SpiderSuite folder or the `SpiderSuite.AppImage` and you are done.
 
-Also In case SpiderSuite fails to connect to the internet and shows SSL errors, install the OpenSSL package which comes packaged with SpiderSuite (SpiderSuite/Win64 OpenSSL v1.1.1n Light.msi).
-
-## **To Uninstall**
-To uninstall SpiderSuite for portable SpiderSuite, just delete the SpiderSuite folder and you are done.  For installed SpiderSuite run the uninstaller located in the SpiderSuite installation directory (SpiderSuite/maintanance_tool.exe).
+For installed Spider Suite, run the maintenance tool located in the SpiderSuite's installation directory (`SpiderSuite/uninstall.exe` in windows and `SpiderSuite/uninstall` in linux).
