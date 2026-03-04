@@ -10,6 +10,3 @@ SpiderSuite is a comprehensive web crawling and security testing platform design
 - **Discord Community** - Join our [Discord server](https://discord.gg/7Gw4n7M2PG)
 - **GitHub Issues** - Report bugs on [GitHub](https://github.com/spidersuite/SpiderSuite)
 - **Email Support** - Contact us at contact@spidersuite.com
-
-## Resources
-- [Articles](Articles): All articles and blog posts on Spider Suite.

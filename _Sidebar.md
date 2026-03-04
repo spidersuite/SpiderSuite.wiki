@@ -5,18 +5,18 @@
   - [User Interface](ui)
 
 - Configurations
-  - [Application](/configurations/application)
-  - [Crawler](configurations/crawler)
-  - [Fuzzer](configurations/fuzzer)
-  - [Intercept](configurations/intercept)
-  - [Request](configurations/request)
+  - [Application](application-config)
+  - [Crawler](crawler-config)
+  - [Fuzzer](fuzzer-config)
+  - [Intercept](intercept-config)
+  - [Request](request-config)
 
 - Crawling
-  - [Standard Crawler](crawling/standard)
-  - [Headless Crawler](crawling/headless)
-  - [Bruteforce Crawler](crawling/bruteforce)
-  - [Onion(TOR) Crawler](crawling/onion)
-  - [Links Crawler](crawling/links)
+  - [Standard Crawler](standard-crawler)
+  - [Headless Crawler](headless-crawler)
+  - [Bruteforce Crawler](bruteforce-crawler)
+  - [Onion(TOR) Crawler](onion-crawler)
+  - [Links Crawler](links-crawler)
 
 - Serialization
   - [Exporting](exporting)
@@ -27,6 +27,3 @@
   - [Compare Tool](tools#compare-tool)
 
 - [HTTPQL](httpql)
-
-- Resources
-  - [Articles](Articles)
