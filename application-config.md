@@ -1,5 +1,5 @@
 ## Application Preferences
-![Preferences Dialog](/documentation/preferences.png)
+![Preferences Dialog](res/preferences.png)
 
 Access application preferences through **Options** → **Preferences** in the menu bar.
 

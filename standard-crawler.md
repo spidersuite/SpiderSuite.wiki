@@ -15,7 +15,7 @@ Crawls websites by extracting and following links from HTML pages. Fast and effi
 - You need speed.
 
 ## Configurations
-![Standard crawler configurations](/documentation/standard_config.png)
+![Standard crawler configurations](res/standard_config.png)
 
 ### Use HTTP2
 Configures the use of HTTP version 2 protocol for request to the target server. If a server turns out to not support HTTP/2 the spider will fall back to using HTTP version 1 by default.
@@ -81,15 +81,12 @@ Connection, SSL and other system errors will not be added to sitemap only error 
 
 ## Crawling
 
-<Steps>
-<Step number={1}>
-**Select Crawler Type**
+
+- **Select Crawler Type**
 
 Choose the 'Standard Crawler' option from the dropdown menu.
-</Step>
 
-<Step number={2}>
-**Enter Target URL**
+- **Enter Target URL**
 
  - Enter the target URL in the URL field
  - Ensure the URL includes the protocol (`http://` or `https://`)
@@ -100,39 +97,28 @@ Choose the 'Standard Crawler' option from the dropdown menu.
  - `https://api.example.com/v1`
  - `http://localhost:3000`
 
-</Step>
-
-<Step number={3}>
-**Configure the crawler**
+- **Configure the crawler**
 
 Click the configuration icon to access and configure crawler settings.
-</Step>
 
-<Step number={4}>
-**Configure Scope**
+- **Configure Scope**
 
 Define what URLs should be crawled:
 
 - Include patterns
 - Exclude patterns
-</Step>
 
-<Step number={5}>
-**Start Crawling**
+- **Start Crawling**
 
 Click the `[Start]` button to begin the crawl. The crawler will immediately start processing the target.
-</Step>
 
-<Step number={6}>
-**Monitor Progress**
+- **Monitor Progress**
 
 Watch the progress indicator in the right corner:
 
 **Progress:** `<pages_crawled>` / `<total_pages>`
-</Step>
 
-<Step number={7}>
-**Control Crawling**
+- **Control Crawling**
 
 While crawling, you have several control options:
 
@@ -149,14 +135,11 @@ While crawling, you have several control options:
 - Click `[Stop]` to terminate the crawl completely
 - Waits for in-flight requests to complete
 - Cannot be resumed - must start fresh
-</Step>
-</Steps>
 
 ### Crawler Behavior
 
-<Callout type="info">
-The sitemap updates in real-time as pages are discovered.
-</Callout>
+> [!NOTE]
+> The sitemap updates in real-time as pages are discovered.
 
 <Card title="Understanding Crawler Actions">
 **When you Pause:**
@@ -172,9 +155,8 @@ The sitemap updates in real-time as pages are discovered.
 - Cannot resume - state is lost
 </Card>
 
-<Callout type="warning">
-After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.
-</Callout>
+> [!WARNING]
+> After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.
 
 ### Completion
 
@@ -203,6 +185,5 @@ Increase limits as you understand the target better.
 
 ### Monitor Resource Usage
 
-<Callout type="info">
-For large sites, consider crawling in stages - start with a shallow crawl to understand the structure, then do targeted deep crawls on specific sections.
-</Callout>
+> [!INFO]
+> For large sites, consider crawling in stages - start with a shallow crawl to understand the structure, then do targeted deep crawls on specific sections.

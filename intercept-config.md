@@ -1,13 +1,11 @@
 # INTERCEPT CONFIG
 
-![Intercept](/documentation/intercept_config.png)
+![Intercept](res/intercept_config.png)
 
 Configurations for the interceptor.
 
-<Callout type="info">
-For Standard Edition, Intercept uses chrome devtool protocal to intercept http(s) requests. 
-So no need for CA Certificate installation.
-</Callout>
+> [!INFO]
+> For Standard Edition, Intercept uses chrome devtool protocal to intercept http(s) requests. So no need for CA Certificate installation.
 
 ## Filter
 
@@ -17,9 +15,8 @@ Configure the filter for deciding which requests should be intercepted and filte
 
 Once set, only the requests that match the scope will be intercepted / logged to history.
 
-<Callout type="info">
-You should use wildcards (* $) for comprehensive matching.
-</Callout>
+> [!INFO]
+> You should use wildcards (* $) for comprehensive matching.
 
 ### Requests to intercept
 
@@ -34,6 +31,5 @@ Match and replace rules allow for the automated modification of HTTP messages as
 
 These rules are ideal for real-time tasks such as updating headers and rewriting body content..
 
-<Callout type="info">
-Match and replace rules are only applied to items that are in scope.
-</Callout>
+> [!INFO]
+> Match and replace rules are only applied to items that are in scope.

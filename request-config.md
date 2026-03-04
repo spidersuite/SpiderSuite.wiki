@@ -1,6 +1,6 @@
 # REQUEST CONFIG
 
-![Request](/documentation/request_config.png)
+![Request](res/request_config.png)
 
 Configurations for the Request.
 
@@ -28,6 +28,5 @@ Configure proxy server details:
 - **Authentication** - Username/password if required
 - **Custom CA certificates** - Add trusted certificates
 
-<Callout type="warning">
-Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.
-</Callout>
+> [!WARNING]
+> Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.

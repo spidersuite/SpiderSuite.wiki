@@ -4,7 +4,7 @@ Common configurations that can be applied to all types of crawlers.
 
 ## **Crawler Limits**
 
-![Crawler limits](/documentation/limits_config.png)
+![Crawler limits](res/limits_config.png)
 
 Control the scope and intensity of crawling operations.
 
@@ -16,13 +16,11 @@ Configure how many simultaneous requests the crawler can make.
 - **Medium (5-10)** - Balanced approach
 - **High (10-20)** - Fast crawling for robust servers
 
-<Callout type="info">
-For Standard Edition only max of 6 concurrent requests are allowed.
-</Callout>
+> [!INFO]
+> For Standard Edition only max of 6 concurrent requests are allowed.
 
-<Callout type="warning">
-High concurrency can overwhelm small servers or trigger rate limiting. Start with lower values and increase if needed.
-</Callout>
+> [!WARNING]
+> High concurrency can overwhelm small servers or trigger rate limiting. Start with lower values and increase if needed.
 
 #### Time Limit
 
@@ -52,9 +50,8 @@ Sets the wait time (in **milliseconds**) between sending sequential requests to 
     * Have strict `robots.txt` or crawling rules.
 * **Unchecked (False):** The spider sends requests in a "tight loop" for maximum speed.
 
-<Callout type="warning">
-Checking this will significantly slow down the overall crawling process.
-</Callout>
+> [!WARNING]
+> Checking this will significantly slow down the overall crawling process.
 
 #### Maximum Pages to Crawl
 Limits the total number of successfully crawled pages.
@@ -85,7 +82,7 @@ Sets the maximum allowed length in **bytes/characters** for a URL link.
 
 ## **Crawler Headers**
 
-![Crawler headers](/documentation/headers_config.png)
+![Crawler headers](res/headers_config.png)
 
 Customize HTTP headers sent with each request.
 
@@ -98,19 +95,18 @@ Add custom headers for specific requirements:
 2. Enter header value
 3. Click `Add`
 
-<Callout type="info">
- Headers apply to all sent requests
-</Callout>
+> [!INFO]
+> Headers apply to all sent requests
 
 ## **Input Fields**
 
-![input](/documentation/input_config.png)
+![input](res/input_config.png)
 
 If filling html forms is allowed, values from this list are used to fill those html forms.
 
 ## **Crawler Exclusion**
 
-![Crawler exclusion](/documentation/exclusion_config.png)
+![Crawler exclusion](res/exclusion_config.png)
 
 Specify resources and patterns to exclude from crawling.
 
@@ -143,7 +139,7 @@ Exclude cookies with specified name
 
 ## **Crawler Authentication**
 
-![Crawler authentication](/documentation/authentication_config.png)
+![Crawler authentication](res/authentication_config.png)
 
 Configure authentication for accessing protected resources.
 
@@ -167,7 +163,7 @@ For traditional login forms:
 
 ## **Crawler Proxy**
 
-![Crawler proxy](/documentation/proxy_config.png)
+![Crawler proxy](res/proxy_config.png)
 
 Route crawler traffic through a proxy server.
 
@@ -181,6 +177,5 @@ Configure proxy server details:
 - **Authentication** - Username/password if required
 - **Custom CA certificates** - Add trusted certificates
 
-<Callout type="warning">
-Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.
-</Callout>
+> [!WARNING]
+> Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.

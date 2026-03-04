@@ -13,7 +13,7 @@ Fetches and processes URLs from files like sitemaps/project_files or link lists.
 - Validating link lists
 
 ## Configurations
-![Links crawler configurations](/documentation/links_config.png)
+![Links crawler configurations](res/links_config.png)
 
 ### Use HTTP2
 Configures the use of HTTP version 2 protocol for request to the target server. If a server turns out to not support HTTP/2 the spider will fall back to using HTTP version 1 by default.
@@ -38,17 +38,13 @@ Connection, SSL and other system errors will not be added to sitemap only error 
 
 ## Crawling
 
-<Steps>
-<Step number={1}>
-**Select Crawler Type**
+- **Select Crawler Type**
 
 Choose the 'Links Crawler' option from the dropdown menu.
-</Step>
 
-<Step number={2}>
-**Enter Target Links file**
+- **Enter Target Links file**
 
-![Choose links](/documentation/choose_links.png)
+![Choose links](res/choose_links.png)
 
 For the Links Crawler, you can load URLs from a file:
 
@@ -60,37 +56,27 @@ For the Links Crawler, you can load URLs from a file:
    - TSV file etc.
 3. Select the file from your filesystem
 
-<Callout type="info">
-The file should contain valid URLs. The crawler will validate each URL before processing.
-</Callout>
-</Step>
+> [!INFO]
+> The file should contain valid URLs. The crawler will validate each URL before processing.
 
-<Step number={3}>
-**Configure the crawler**
+- **Configure the crawler**
 
 Click the configuration icon to access and configure crawler settings.
 
-<Callout type="info">
-The used wordlist can also be set using the configuration dialog.
-</Callout>
-</Step>
+> [!INFO]
+> The used wordlist can also be set using the configuration dialog.
 
-<Step number={4}>
-**Start Crawling**
+- **Start Crawling**
 
 Click the `[Start]` button to begin the crawl. The crawler will immediately start processing the target.
-</Step>
 
-<Step number={5}>
-**Monitor Progress**
+- **Monitor Progress**
 
 Watch the progress indicator in the right corner:
 
 **Progress:** `<pages_crawled>` / `<total_pages>`
-</Step>
 
-<Step number={6}>
-**Control Crawling**
+- **Control Crawling**
 
 While crawling, you have several control options:
 
@@ -112,11 +98,9 @@ While crawling, you have several control options:
 
 ### Crawler Behavior
 
-<Callout type="info">
-The sitemap updates in real-time as pages are discovered.
-</Callout>
+> [!INFO]
+> The sitemap updates in real-time as pages are discovered.
 
-<Card title="Understanding Crawler Actions">
 **When you Pause:**
 - Stops sending new requests
 - Processes responses already received
@@ -128,8 +112,6 @@ The sitemap updates in real-time as pages are discovered.
 - Waits for pending responses
 - Cleans up resources
 - Cannot resume - state is lost
-</Card>
 
-<Callout type="warning">
-After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.
-</Callout>
+> [!WARNING]
+> After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.

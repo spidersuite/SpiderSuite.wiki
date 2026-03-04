@@ -1,6 +1,6 @@
 # FUZZER CONFIG
 
-![Fuzzer](/documentation/fuzzer_config.png)
+![Fuzzer](res/fuzzer_config.png)
 
 Configurations for the Fuzzer.
 
@@ -11,9 +11,8 @@ Configurations for the Fuzzer.
 - **Sequential** - Fuzzes by place one payload after another.
 - **Parallel** - Fuzzes by replacing all markers with new payload with each iteration.
 
-<Callout type="info">
-This is only applied to multiple marker fuzzing.
-</Callout>
+> [!INFO]
+> This is only applied to multiple marker fuzzing.
 
 ### Concurrent Requests (Connections)
 
@@ -23,13 +22,11 @@ Configure how many simultaneous requests the fuzzer can make.
 - **Medium (5-10)** - Balanced approach
 - **High (10-20)** - Fast crawling for robust servers
 
-<Callout type="info">
-For Standard Edition only max of 6 concurrent requests are allowed.
-</Callout>
+> [!INFO]
+> For Standard Edition only max of 6 concurrent requests are allowed.
 
-<Callout type="warning">
-High concurrency can overwhelm small servers or trigger rate limiting. Start with lower values and increase if needed.
-</Callout>
+> [!WARNING]
+> High concurrency can overwhelm small servers or trigger rate limiting. Start with lower values and increase if needed.
 
 ### Request Timeout
 Sets the maximum waiting duration in **milliseconds** for a request to elicit a response from the target server.
@@ -49,9 +46,8 @@ Sets the wait time (in **milliseconds**) between sending sequential requests to 
 * **Checked (True):** The fuzzer waits for the specified duration before sending the next request. This is recommended for targets that:
 * **Unchecked (False):** The fuzzer sends requests in a "tight loop" for maximum speed.
 
-<Callout type="warning">
-Checking this will significantly slow down the overall fuzzing process.
-</Callout>
+> [!WARNING]
+> Checking this will significantly slow down the overall fuzzing process.
 
 ## Proxy Config
 
@@ -63,6 +59,5 @@ Configure proxy server details:
 - **Authentication** - Username/password if required
 - **Custom CA certificates** - Add trusted certificates
 
-<Callout type="warning">
-Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.
-</Callout>
+> [!WARNING]
+> Disabling SSL verification can expose you to security risks. Only use this option in controlled testing environments.

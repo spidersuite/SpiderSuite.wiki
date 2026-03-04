@@ -14,7 +14,7 @@ Attempts to find pages and directories by testing common paths and filenames.
 - Discovering API endpoints
 
 ## Configurations
-![Bruteforce crawler configurations](/documentation/bruteforce_config.png)
+![Bruteforce crawler configurations](res/bruteforce_config.png)
 
 ### Use HTTP2
 Configures the use of HTTP version 2 protocol for request to the target server. If a server turns out to not support HTTP/2 the spider will fall back to using HTTP version 1 by default.
@@ -47,9 +47,8 @@ OR
 
 You can add your own file containing all wordlists to be used for bruteforcing webpages.
 
-<Callout type="info">
-The added custom file must contain a single path for each new line.
-</Callout>
+> [!INFO]
+> The added custom file must contain a single path for each new line.
 
 ### Follow `robots.txt` Exclusions
 Configures the crawler to follow the “/robots.txt” exclusions if available. The robots.txt exclusion is highly dependent on the user-agent used hence the crawler will follow the exclusions according to the user-agents you’ve chosen.
@@ -62,15 +61,11 @@ Connection, SSL and other system errors will not be added to sitemap only error 
 
 ## Crawling
 
-<Steps>
-<Step number={1}>
-**Select Crawler Type**
+- **Select Crawler Type**
 
 Choose the 'Bruteforce Crawler' option from the dropdown menu.
-</Step>
 
-<Step number={2}>
-**Enter Target URL base**
+- **Enter Target URL base**
 
  - Enter the target URL base in the URL Target field
  - Ensure the URL includes the protocol (`http://` or `https://`)
@@ -81,44 +76,31 @@ Choose the 'Bruteforce Crawler' option from the dropdown menu.
  - `https://api.example.com/v1`
  - `http://localhost:3000`
 
-<Callout type="info">
-The crawler with bruteforce pages starting from the base of the target, 
+> [!INFO]
+> The crawler with bruteforce pages starting from the base of the target, 
 hence if the base is `https://example.com/v1/` pages will be added starting from the end of the base target `https://example.com/v1/*`
-</Callout>
 
-</Step>
-
-<Step number={3}>
-**Configure the crawler**
+- **Configure the crawler**
 
 Click the configuration icon to access and configure crawler settings.
 
-<Callout type="info">
-The used wordlist can also be set using the configuration dialog.
-</Callout>
-</Step>
+> [!INFO]
+> The used wordlist can also be set using the configuration dialog.
 
-<Step number={4}>
-**Start Crawling**
+- **Start Crawling**
 
 Click the `[Start]` button to begin the crawl. The crawler will immediately start processing the target.
-</Step>
 
-<Step number={5}>
-**Monitor Progress**
+- **Monitor Progress**
 
 Watch the progress indicator in the right corner:
 
 **Progress:** `<pages_crawled>` / `<pages_crawled>`
 
-<Callout type="info">
-Because the bruteforce crawler reads the worldist file by streaming one line at a time,
- the crawler does not have information about the total number of pages its going to crawl hence the progress only shows crawled pages.
-</Callout>
-</Step>
+> [!INFO]
+> Because the bruteforce crawler reads the worldist file by streaming one line at a time, the crawler does not have information about the total number of pages its going to crawl hence the progress only shows crawled pages.
 
-<Step number={6}>
-**Control Crawling**
+- **Control Crawling**
 
 While crawling, you have several control options:
 
@@ -135,16 +117,13 @@ While crawling, you have several control options:
 - Click `[Stop]` to terminate the crawl completely
 - Waits for in-flight requests to complete
 - Cannot be resumed - must start fresh
-</Step>
-</Steps>
 
 ### Crawler Behavior
 
-<Callout type="info">
+> [!INFO]
 The sitemap updates in real-time as pages are discovered.
-</Callout>
 
-<Card title="Understanding Crawler Actions">
+#### Understanding Crawler Actions
 **When you Pause:**
 - Stops sending new requests
 - Processes responses already received
@@ -156,8 +135,6 @@ The sitemap updates in real-time as pages are discovered.
 - Waits for pending responses
 - Cleans up resources
 - Cannot resume - state is lost
-</Card>
 
-<Callout type="warning">
-After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.
-</Callout>
+> [!WARNING]
+> After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.

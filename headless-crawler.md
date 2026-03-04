@@ -14,7 +14,7 @@ Uses a headless browser to render pages and execute JavaScript. Captures content
 - JavaScript frameworks (React, Vue, Angular)
 
 ## Configurations
-![Headless crawler configurations](/documentation/headless_config.png)
+![Headless crawler configurations](res/headless_config.png)
 
 ### Ignore query parameters
 Configures the crawler to ignore crawling same paths with different query parameter values.
@@ -35,23 +35,20 @@ The robot’s exclusion standard, also known as the robot’s exclusion protocol
 ### Scroll the page 
 Configures the headless crawler to scroll to the bottom and back after the page is fully loaded.
 
-<Callout type="info">
-For sites with infinite scrolling, the crawler only scrolls until the second content load then scrolls back to the top.
-</Callout>
+> [!INFO]
+> For sites with infinite scrolling, the crawler only scrolls until the second content load then scrolls back to the top.
 
 ### Fill html forms and inputs
 Configures the headless crawler to fill all available html forms and inputs after the page is fully loaded.
 
-<Callout type="info">
-This option only allows for filling of forms and inputs without submision.
-</Callout>
+> [!INFO]
+> This option only allows for filling of forms and inputs without submision.
 
 ### Submit filled html forms and inputs
 Configures the headless crawler to submit all filled html forms and inputs after the page is fully loaded.
 
-<Callout type="info">
-Only if all the required fields of the form or input are filled will the form be submitted.
-</Callout>
+> [!INFO]
+> Only if all the required fields of the form or input are filled will the form be submitted.
 
 ### Show failed requests (4XX and 5XX)
 Configures the crawler not to discard 4XX and 5XX error responses and instead, add them to database and send them to sitemap.
@@ -59,15 +56,11 @@ Connection, SSL and other system errors will not be added to sitemap only error 
 
 ## Crawling
 
-<Steps>
-<Step number={1}>
-**Select Crawler Type**
+- **Select Crawler Type**
 
 Choose the `Headless Crawler` option from the dropdown menu.
-</Step>
 
-<Step number={2}>
-**Enter Target URL**
+- **Enter Target URL**
 
  - Enter the target URL in the URL field
  - Ensure the URL includes the protocol (`http://` or `https://`)
@@ -78,39 +71,28 @@ Choose the `Headless Crawler` option from the dropdown menu.
  - `https://api.example.com/v1`
  - `http://localhost:3000`
 
-</Step>
-
-<Step number={3}>
-**Configure the crawler**
+- **Configure the crawler**
 
 Click the configuration icon to access and configure crawler settings.
-</Step>
 
-<Step number={4}>
-**Configure Scope**
+- **Configure Scope**
 
 Define what URLs should be crawled:
 
 - Include patterns
 - Exclude patterns
-</Step>
 
-<Step number={5}>
-**Start Crawling**
+- **Start Crawling**
 
 Click the `[Start]` button to begin the crawl. The crawler will immediately start processing the target.
-</Step>
 
-<Step number={6}>
-**Monitor Progress**
+- **Monitor Progress**
 
 Watch the progress indicator in the right corner:
 
 **Progress:** `<pages_crawled>` / `<total_pages>`
-</Step>
 
-<Step number={7}>
-**Control Crawling**
+- **Control Crawling**
 
 While crawling, you have several control options:
 
@@ -132,11 +114,9 @@ While crawling, you have several control options:
 
 ### Crawler Behavior
 
-<Callout type="info">
-The sitemap updates in real-time as pages are discovered.
-</Callout>
+> [!INFO]
+> The sitemap updates in real-time as pages are discovered.
 
-<Card title="Understanding Crawler Actions">
 **When you Pause:**
 - Stops sending new requests
 - Processes responses already received
@@ -148,11 +128,9 @@ The sitemap updates in real-time as pages are discovered.
 - Waits for pending responses
 - Cleans up resources
 - Cannot resume - state is lost
-</Card>
 
-<Callout type="warning">
+> [!WARNING]
 After clicking Stop or Pause, you may see pages still being added to the sitemap. This is normal - the crawler is processing responses that were already in flight.
-</Callout>
 
 ### Completion
 
@@ -181,6 +159,5 @@ Increase limits as you understand the target better.
 
 ### Monitor Resource Usage
 
-<Callout type="info">
-For large sites, consider crawling in stages - start with a shallow crawl to understand the structure, then do targeted deep crawls on specific sections.
-</Callout>
+> [!INFO]
+> For large sites, consider crawling in stages - start with a shallow crawl to understand the structure, then do targeted deep crawls on specific sections.
